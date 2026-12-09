@@ -1,20 +1,20 @@
 {
-  "name": "wreq",
-  "package": "wreq",
-  "version": "1.0.0",
-  "title": "مكتبة wreq — مكتبة wreq للغة APL للغة APL",
-  "description": "مكتبة wreq للغة APL. كلمات عربية للغة APL تلف حزمة wreq.",
-  "entry": "wreq_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wreq"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wreq"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wreq"
+ "name": "wreq",
+ "package": "wreq",
+ "version": "1.0.0",
+ "title": "مكتبة wreq للغة APL",
+ "description": "مكتبة wreq للغة APL. كلمات عربية للغة APL تلف حزمة wreq.",
+ "entry": "wreq_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wreq"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wreq"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wreq"
 }
